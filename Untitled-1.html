@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Portfolio</title>
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+   <style>
+    body {
+       background: radial-gradient(circle at right, #2a1b1b, #0b1a24);
+    }
+
+
+
+     img {
+         z-index: 1;
+         border-radius: 20px;
+     }
+      .skills-slider {
+      display: flex;
+      gap: 2rem;
+      animation: slide 15s linear infinite;
+      width: max-content;
+    }
+
+    .skill {
+      min-width: 100px;
+      text-align: center;
+      font-weight: bold;
+      color: #6c757d; /* Bootstrap text-secondary */
+    }
+
+    @keyframes slide {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .overflow-hidden {
+      overflow: hidden;
+    }
+
+   </style>
+
+  
+</head>
+<body class="bg-dark text-light">
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark ">
+  <div class="container py-4">
+    
+    <!-- Brand -->
+    <a class="navbar-brand fw-bold" href="#">Vraj Thesiya</a>
+    
+    <!-- Toggler / Hamburger -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+      aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Collapsible Menu -->
+    <div class="collapse navbar-collapse" id="navbarContent">
+      <ul class="navbar-nav ms-auto gap-lg-4">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contacts</a></li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="container py-5">
+  <div class="row align-items-center">
+
+    <!-- LEFT CONTENT -->
+    <div class="col-md-6">
+      <h1 class="display-4 fw-bold">
+        Hello<span class="text-danger">.</span>
+      </h1>
+
+      <div class="d-flex align-items-center mb-3">
+        <span class="me-3 border-bottom border-danger w-25"></span>
+        <h4 class="mb-0">I’m Vraj Thesiya</h4>
+      </div>
+
+      <h1 class="fw-bold mb-4">Software Developer</h1>
+
+      <div class="mt-4">
+        <button class="btn btn-danger px-4 py-2 me-3">
+          Got a project?
+        </button>
+        <button class="btn btn-outline-danger px-4 py-2">
+          My resume
+        </button>
+      </div>
+    </div>
+
+    <!-- RIGHT IMAGE -->
+    <div class="col-md-6 text-center position-relative">
+      <img src="c:\Users\Admin\Downloads\Selected photo.jfif"
+           class="img-fluid position-relative "
+           style="max-width: 320px; ">
+    </div>
+
+  </div>
+ <!-- ================= SKILLS STRIP ================= -->
+<!-- <div class="container-fluid  border-secondary">
+  <div class="container py-4">
+    <div class="row text-center text-secondary">
+
+      <div class="col">HTMLS</div>
+      <div class="col">CSS</div>
+      <div class="col">Javascript</div>
+      <div class="col">Node.js</div>
+      <div class="col">React</div>
+      <div class="col">Git</div>
+      <div class="col">Github</div>
+
+    </div>
+  </div>
+</div> -->
+
+
+<div class="container-fluid border-secondary overflow-hidden py-4">
+  <div class="container">
+    <div class="skills-slider">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Node.js</div>
+      <div class="skill">React</div>
+      <div class="skill">Git</div>
+      <div class="skill">GitHub</div>
+
+      <!-- Repeat for smooth infinite scroll -->
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Node.js</div>
+      <div class="skill">React</div>
+      <div class="skill">Git</div>
+      <div class="skill">GitHub</div>
+    </div>
+  </div>
+</div>
+
+</section>
+
+<!-- ================= ABOUT SECTION ================= -->
+<section class="container py-5 text-light">
+  <div class="row align-items-center">
+
+    <!-- LEFT SIDE (Services) -->
+    <div class="col-md-4 position-relative">
+
+      <!-- Vertical Line -->
+      <div class="position-absolute top-0 start-0 h-100 border-start border-danger"></div>
+
+      <div class="ps-4 mb-4 d-flex align-items-center gap-3">
+        <span class="text-danger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+  <path d="M3 4h18v14H3V4zm16 12V8l-7 5-7-5v8h14z"/>
+  <path d="M9 20h6v-2H9v2z"/>
+</svg>
+</span>
+        <span>Website Development</span>
+      </div>
+
+      <div class="ps-4 mb-4 d-flex align-items-center gap-3">
+        <span class="text-danger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+  <path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm5 18a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/>
+</svg>
+</span>
+        <span>App Development</span>
+      </div>
+
+      <div class="ps-4 d-flex align-items-center gap-3">
+        <span class="text-danger"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+  <path d="M7 18h10a4 4 0 0 0 .4-8 5 5 0 0 0-9.7 1.5A3.5 3.5 0 0 0 7 18z"/>
+</svg>
+</span>
+        <span>Website Hosting</span>
+      </div>
+
+    </div>
+
+    <!-- RIGHT SIDE (About Content) -->
+    <div class="col-md-8">
+      <h2 class="fw-bold mb-3">About me</h2>
+
+      <p class="text-secondary mb-4">
+        I started my software journey from photography. Through that,
+        I learned to love the process of creating from scratch.
+        Since then, this has led me to software development as it
+        fulfills my love for learning and building things.
+      </p>
+
+      <!-- STATS -->
+      <div class="row">
+        <div class="col">
+          <h3 class="fw-bold">
+            120 <span class="text-danger">+</span>
+          </h3>
+          <small class="text-secondary">Completed Projects</small>
+        </div>
+
+        <div class="col">
+          <h3 class="fw-bold">
+            95 <span class="text-danger">%</span>
+          </h3>
+          <small class="text-secondary">Client satisfaction</small>
+        </div>
+
+        <div class="col">
+          <h3 class="fw-bold">
+            10 <span class="text-danger">+</span>
+          </h3>
+          <small class="text-secondary">Years of experience</small>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- ================= PROJECTS SECTION ================= -->
+<section class="container py-5 text-light">
+
+  <!-- Section Title -->
+  <div class="text-center mb-5">
+    <h2 class="fw-bold">Projects</h2>
+    
+  </div>
+
+  <!-- ===== Project 1 ===== -->
+  <div class="row align-items-center mb-5">
+
+    <!-- Left content -->
+    <div class="col-md-6">
+      <h5>Battleship</h5>
+
+      <span class="badge bg-secondary me-1">HTML</span>
+      <span class="badge bg-secondary me-1">CSS</span>
+      <span class="badge bg-secondary me-1">Javascript</span>
+      <span class="badge bg-secondary">Node.js</span>
+
+      <p class="text-secondary mt-3">
+        Used components of Javascript to implement basic data structures
+        through the game of Battleship.
+      </p>
+
+      <button class="btn btn-danger btn-sm me-2">View Github</button>
+      <button class="btn btn-outline-light btn-sm">View project ↗</button>
+    </div>
+
+    <!-- Right preview -->
+    <div class="col-md-6  p-4 rounded text-secondary">
+      <img src="c:\Users\Admin\Downloads\images.jfif"
+           class="img-fluid position-relative "
+           style="max-width: 320px; ">
+    </div>
+  </div>
+
+  <!-- ===== Project 2 ===== -->
+  <div class="row align-items-center mb-5">
+
+    <!-- Left preview -->
+    <div class="col-md-6  p-4 rounded text-center">
+      <img src="c:\Users\Admin\Downloads\images (1).jfif"
+           class="img-fluid position-relative "
+           style="max-width: 320px; ">
+    </div>
+
+    <!-- Right content -->
+    <div class="col-md-6">
+      <h5>Movie Titles API</h5>
+
+      <span class="badge bg-secondary me-1">HTML</span>
+      <span class="badge bg-secondary me-1">CSS</span>
+      <span class="badge bg-secondary me-1">Javascript</span>
+      <span class="badge bg-secondary me-1">API</span>
+      <span class="badge bg-secondary">Version control</span>
+
+      <p class="text-secondary mt-3">
+        Uses a public movie API to build a movie list and manage
+        favorites with sorting.
+      </p>
+
+      <button class="btn btn-danger btn-sm me-2">View Github</button>
+      <button class="btn btn-outline-light btn-sm">View project ↗</button>
+    </div>
+  </div>
+
+  <!-- ===== Project 3 ===== -->
+  <div class="row align-items-center mb-5">
+
+    <!-- Left content -->
+    <div class="col-md-6">
+      <h5>Javascript Calculator</h5>
+
+      <span class="badge bg-secondary me-1">HTML</span>
+      <span class="badge bg-secondary me-1">CSS</span>
+      <span class="badge bg-secondary me-1">Javascript</span>
+      <span class="badge bg-secondary">Node.js</span>
+
+      <p class="text-secondary mt-3">
+        Uses simple algorithm concepts in Javascript to produce
+        arithmetic results.
+      </p>
+
+      <button class="btn btn-danger btn-sm me-2">View Github</button>
+      <button class="btn btn-outline-light btn-sm">View project ↗</button>
+    </div>
+
+    <!-- Right preview -->
+    <div class="col-md-6 p-4 rounded text-secondary">
+      <img src="c:\Users\Admin\Downloads\Coding-is-more-than-a-skillset-its-an-approach-to-problem-solving.jpg"
+           class="img-fluid position-relative "
+           style="max-width: 320px; ">
+    </div>
+  </div>
+
+  <!-- ===== Project 4 ===== -->
+  <div class="row align-items-center">
+
+    <!-- Left preview -->
+    <div class="col-md-6  p-4 rounded text-center">
+     <img src="c:\Users\Admin\Downloads\images (2).jfif"
+           class="img-fluid position-relative "
+           style="max-width: 320px; ">
+    </div>
+
+    <!-- Right content -->
+    <div class="col-md-6">
+      <h5>SaaS Landing Page</h5>
+
+      <span class="badge bg-secondary me-1">HTML</span>
+      <span class="badge bg-secondary">CSS</span>
+
+      <p class="text-secondary mt-3">
+        Used HTML concepts such as creating a form and
+        flexbox/grid layout to produce a landing page.
+      </p>
+
+      <button class="btn btn-danger btn-sm me-2">View Github</button>
+      <button class="btn btn-outline-light btn-sm">View project ↗</button>
+    </div>
+  </div>
+
+</section>
+<!-- ================= CONTACT SECTION ================= -->
+<section class="container py-5 text-light">
+
+  <div class="row align-items-center">
+
+    <!-- LEFT CONTENT -->
+    <div class="col-md-6">
+      <small class="text-secondary border-bottom border-danger pb-1">
+        Contacts
+      </small>
+
+      <h1 class="fw-bold mt-4">Have a project?</h1>
+      <h1 class="fw-bold mb-4">Let’s talk!</h1>
+
+      <button class="btn btn-danger px-4 py-2">
+        Submit
+      </button>
+    </div>
+
+    <!-- RIGHT FORM -->
+    <div class="col-md-6">
+
+      <form>
+        <div class="mb-4">
+          <label class="text-secondary">Name</label>
+          <input type="text" class="form-control bg-dark text-light border-0 border-bottom rounded-0">
+        </div>
+
+        <div class="mb-4">
+          <label class="text-secondary">Email</label>
+          <input type="email" class="form-control bg-dark text-light border-0 border-bottom rounded-0">
+        </div>
+
+        <div class="mb-4">
+          <label class="text-secondary">Message</label>
+          <textarea rows="3"
+            class="form-control bg-dark text-light border-0 border-bottom rounded-0">
+          </textarea>
+        </div>
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="text-center py-4 text-secondary border-top border-dark">
+  <h6 class="text-light mb-1">Jensen Omega</h6>
+  <p class="mb-3">
+    Designed with love, all right reserved for Jensen Omega.
+  </p>
+
+  <div class="d-flex justify-content-center gap-3">
+    <span class="border rounded-circle p-2"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="white">
+  <path d="M2 4h20v16H2V4zm10 7L4 6v12h16V6l-8 5z"/>
+</svg>
+</span>
+    <span class="border rounded-circle p-2"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="white">
+  <path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.2-1.2-1.5-1.2-1.5-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 .1.8 2.1 3.3 1.5.1-.7.4-1.2.7-1.5-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.9 4.9 18.9 5.2 18.9 5.2c.6 1.6.2 2.8.1 3.1.7.8 1.2 1.9 1.2 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.7 18.3.5 12 .5z"/>
+</svg>
+</span>
+    <span class="border rounded-circle p-2"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="white">
+  <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm7 0h3.8v1.7h.1c.5-1 1.7-2 3.6-2 3.9 0 4.6 2.6 4.6 5.9V21h-4v-5.4c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21h-4V9z"/>
+</svg>
+</span>
+  </div>
+</footer>
+
+
+
+
+</body>
+
+
+</html>
